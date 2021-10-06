@@ -75,9 +75,9 @@ Game ini akan dibuat dengan menggunakan Game Engine Unity2D
 
 | **2.5.1 Technical Specification** |
 | --- |
-| Platform : | Android Mobile |
-| Programming Language : | C# |
-| Operating System Version : | Android 5.1 With API Level 21 |
+| Platform : Android Mobile |  |
+| Programming Language : C# |  |
+| Operating System Version : Android 5.1 With API Level 21 |  |
 
 
 # **3. Technical Feature**
