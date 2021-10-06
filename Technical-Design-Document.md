@@ -34,7 +34,7 @@ Pada game ini akan di implementasikan fitur – fitur berikut :
 
 - Upgrade &amp; Unlock Resources
 - Auto Collect Coin
-- Achievement / Pencapaian saat dengan Syarat Resources Terbuka
+- Achievement / Pencapaian
 
 
 # **2. Technical Overview**
