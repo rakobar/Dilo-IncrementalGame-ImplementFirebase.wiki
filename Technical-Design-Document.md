@@ -112,15 +112,17 @@ Pada game ini juga akan ditambahkan fitur achievement(Pencapaian), fitur ini aka
 
 Membuat UI untuk achievement, yang nantinya achievement ini akan muncul sebagai pop up. Setelah itu membuat script yang akan mengontrol munculnya achievement ini.
 
-1.
-# **Technical Design**
+# **4. Technical Design**
 
 **4.1 Class Diagram**
 ![](https://github.com/rezelion/Dilo-IncrementalGame-ImplementFirebase/blob/Main-Branch/TDD/Class%20Diagram.jpg)
+
+
 **4.2 Activity Diagram**
 ![](https://github.com/rezelion/Dilo-IncrementalGame-ImplementFirebase/blob/Main-Branch/TDD/Activity%20Diagram.jpg)
-1.
-# **Administrative Data**
+
+
+# **5. Administrative Data**
 
 **5.1 Server**
 
