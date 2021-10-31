@@ -119,7 +119,7 @@ Membuat UI untuk achievement, yang nantinya achievement ini akan muncul sebagai 
 
 **4.2 Activity Diagram**
 
-![](https://github.com/rezelion/Dilo-IncrementalGame-ImplementFirebase/blob/Main-Branch/TDD/Activity%20Diagram.jpg)
+![](https://github.com/rezelion/Dilo-IncrementalGame-ImplementFirebase/blob/Main-Branch/TDD/Activity%20Diagram.png)
 
 
 # **5. Administrative Data**
