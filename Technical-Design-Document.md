@@ -148,6 +148,7 @@ Membuat UI untuk achievement, yang nantinya achievement ini akan muncul sebagai 
 
 | **Item** | **Value** | **Note** |
 | --- | --- | --- |
+| Firebase | ahmadspade2014@gmail.com | Firebase Analytics & Storage |
 | Google Store Account | - | - |
 | Apple Dev Id | - | - |
 | Username | - | - |
